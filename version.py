@@ -1,0 +1,3 @@
+APP_NAME = "TubeFactory"
+APP_VERSION = "1.0.0"
+BUILD_NUMBER = 1
